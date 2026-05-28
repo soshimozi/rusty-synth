@@ -1,3 +1,8 @@
+//! # `output_node`
+//!
+//! Terminal node that forwards its audio input to its audio output; used as
+//! the sink for the [`AudioGraph`](crate::audio_graph::AudioGraph) render plan.
+
 use crate::audio_node::{AudioNode, PortInfo, PortKind};
 
 pub struct OutputNode;

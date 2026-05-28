@@ -1,3 +1,12 @@
+//! # `multiply_node`
+//!
+//! Multiplies two audio signals together and scales the result by a constant
+//! multiplier parameter.
+//!
+//! ```ignore
+//! let mul = MultiplyNode::new(MultiplyParams::new(1.0));
+//! ```
+
 use crate::{
     audio_node::{AudioNode, PortInfo, PortKind},
     parameter::FloatParam,

@@ -1,4 +1,12 @@
-use rand::{Rng, RngExt};
+//! # `oscillator_node`
+//!
+//! PolyBLEP oscillator supporting sine, square, saw, pulse and noise
+//! (white/pink/brown) waveforms with a frequency CV input.
+//!
+//! ```ignore
+//! let osc = OscillatorNode::new(Waveform::Saw, 220.0, 44_100.0);
+//! ```
+
 use std::f32::consts::TAU;
 
 use crate::{

@@ -1,3 +1,12 @@
+//! # `offset_node`
+//!
+//! Adds a constant offset and a control-voltage offset input to an incoming
+//! audio signal.
+//!
+//! ```ignore
+//! let offset = OffsetNode::new(OffsetParams::new(0.25));
+//! ```
+
 use crate::{
     audio_node::{AudioNode, PortInfo, PortKind},
     parameter::FloatParam,

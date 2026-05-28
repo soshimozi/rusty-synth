@@ -1,6 +1,14 @@
-// Delay Node
-//
-// Implements a simple mono delay line with feedback and dry/wet mix control.
+//! # `delay_node`
+//!
+//! Simple mono delay line with feedback and dry/wet mix control.
+//!
+//! ```ignore
+//! let delay = DelayNode::new(
+//!     DelayParams::new(250.0, 0.5, 0.3),
+//!     44_100.0,
+//!     2_000.0,
+//! );
+//! ```
 
 use crate::{
     audio_node::{AudioNode, PortInfo, PortKind},

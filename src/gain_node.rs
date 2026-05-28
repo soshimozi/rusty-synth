@@ -1,3 +1,12 @@
+//! # `gain_node`
+//!
+//! Multiplies an audio signal by a gain parameter plus a control-voltage
+//! gain input.
+//!
+//! ```ignore
+//! let gain = GainNode::new(GainParams::new(0.8));
+//! ```
+
 use crate::{
     audio_node::{AudioNode, PortInfo, PortKind},
     parameter::FloatParam,

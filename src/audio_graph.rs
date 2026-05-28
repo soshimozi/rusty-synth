@@ -1,7 +1,16 @@
-// Audio Graph
-//
-// Owns the node graph, validates connections, builds a topological render
-// plan, and mixes block-sized port buffers between nodes.
+//! # `audio_graph`
+//!
+//! Owns the node graph, validates port connections, builds a topological
+//! render plan, and mixes block-sized port buffers between nodes.
+//!
+//! ```ignore
+//! let mut graph = AudioGraph::new(256);
+//! let osc_id = graph.add_node(OscillatorNode::new(Waveform::Saw, 220.0, 44_100.0));
+//! let out_id = graph.add_node(OutputNode);
+//! graph.connect(osc_id, 0, out_id, 0)?;
+//! graph.set_output_node(out_id)?;
+//! let block = graph.render_block()?;
+//! ```
 
 use anyhow::Result;
 

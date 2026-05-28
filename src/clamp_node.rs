@@ -1,3 +1,11 @@
+//! # `clamp_node`
+//!
+//! Clamps an audio signal between configurable minimum and maximum values.
+//!
+//! ```ignore
+//! let clamp = ClampNode::new(ClampParams::new(-1.0, 1.0));
+//! ```
+
 use crate::{
     audio_node::{AudioNode, PortInfo, PortKind},
     parameter::FloatParam,

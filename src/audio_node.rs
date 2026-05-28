@@ -1,3 +1,8 @@
+//! # `audio_node`
+//!
+//! Defines the [`AudioNode`] trait and supporting port-description types
+//! ([`PortInfo`], [`PortKind`]) that every node in the graph implements.
+
 use anyhow::Result;
 
 pub type NodeId = usize;

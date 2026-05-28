@@ -1,3 +1,12 @@
+//! # `distortion_node`
+//!
+//! Waveshaping distortion with an internal HPF / LPF / HPF chain for tonal
+//! shaping around the saturated stage.
+//!
+//! ```ignore
+//! let dist = DistortionNode::new(DistortionParams::new(4.0, 1.0), 44_100.0);
+//! ```
+
 use crate::{
     audio_node::{AudioNode, PortInfo, PortKind},
     parameter::FloatParam,

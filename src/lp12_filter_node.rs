@@ -1,3 +1,12 @@
+//! # `lp12_filter_node`
+//!
+//! 12 dB/octave resonant lowpass filter with smoothed parameter changes and
+//! additive cutoff/resonance CV inputs.
+//!
+//! ```ignore
+//! let filter = LP12FilterNode::new(LP12FilterParams::new(700.0, 1.0), 44_100.0);
+//! ```
+
 use std::f32::consts::TAU;
 
 use crate::{

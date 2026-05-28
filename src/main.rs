@@ -1,7 +1,7 @@
-// Rusty Synth
-//
-// Wires a small audio graph together and streams rendered blocks to the
-// default CPAL output device.
+//! # Rusty Synth
+//!
+//! Binary entry point. Builds a small audio graph and streams the rendered
+//! blocks to the default CPAL output device.
 
 use cpal::traits::{DeviceTrait, HostTrait, StreamTrait};
 

@@ -1,3 +1,13 @@
+//! # `parameter`
+//!
+//! Lock-free atomic [`f32`] parameter, shareable across threads via cloning.
+//!
+//! ```ignore
+//! let p = FloatParam::new(0.0);
+//! p.set(0.5);
+//! let v = p.get();
+//! ```
+
 use std::sync::{
     Arc,
     atomic::{AtomicU32, Ordering},

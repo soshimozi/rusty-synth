@@ -1,7 +1,11 @@
-// Bias Node
-//
-// Adds a static bias parameter and a control-voltage bias input to an
-// incoming control signal.
+//! # `bias_node`
+//!
+//! Adds a static bias parameter and a control-voltage bias input to an
+//! incoming control signal.
+//!
+//! ```ignore
+//! let bias = BiasNode::new(BiasParams::new(0.5));
+//! ```
 
 use crate::{
     audio_node::{AudioNode, PortInfo, PortKind},

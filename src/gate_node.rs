@@ -1,7 +1,11 @@
-// Gate Node
-//
-// Emits a constant gate/control value for driving envelopes or other
-// control-rate inputs.
+//! # `gate_node`
+//!
+//! Emits a constant gate/control value for driving envelopes or other
+//! control-rate inputs.
+//!
+//! ```ignore
+//! let gate = GateNode::new(GateParams::new(1.0));
+//! ```
 
 use crate::{
     audio_node::{AudioNode, PortInfo, PortKind},

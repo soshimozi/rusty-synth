@@ -1,3 +1,14 @@
+//! # `envelope_node`
+//!
+//! Linear ADSR envelope generator driven by a gate control input.
+//!
+//! ```ignore
+//! let env = EnvelopeNode::new(
+//!     EnvelopeParams::new(20.0, 150.0, 0.7, 300.0),
+//!     44_100.0,
+//! );
+//! ```
+
 use crate::{
     audio_node::{AudioNode, PortInfo, PortKind},
     parameter::FloatParam,

@@ -1,3 +1,12 @@
+//! # `xor_shift32`
+//!
+//! Small, fast 32-bit XorShift PRNG used by the noise oscillators.
+//!
+//! ```ignore
+//! let mut rng = XorShift32::new(0xbaadbeef);
+//! let sample: f32 = rng.next_f32();
+//! ```
+
 pub struct XorShift32 {
     pub state: u32,
 }
